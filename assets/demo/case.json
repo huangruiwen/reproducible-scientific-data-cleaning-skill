@@ -1,0 +1,11 @@
+{
+  "case_id": "synthetic-cleaning-demo",
+  "note": "人工合成示例用例，仅用于演示接口与输出格式，不是任何正式案例或答案。",
+  "output_contract": {
+    "case_id": {"type": "string", "description": "案例编号"},
+    "cleaned_data": {"type": "string", "description": "工单指定的清洗表路径"},
+    "quality_report": {"type": "string", "description": "质量报告路径"},
+    "change_log": {"type": "string", "description": "逐格改动账目路径"},
+    "summary": {"type": "object", "description": "清洗汇总指标"}
+  }
+}
