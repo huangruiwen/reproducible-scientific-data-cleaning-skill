@@ -1,0 +1,10 @@
+﻿sample_id,conc_mgL,measure_date,note,operator
+S-01,12.5,2023-01-05,initial reading,MÃ¼ller
+s-01 ,12.500,2023-01-05,duplicate with case and space noise,Müller
+S-02,-999,2023/1/6,missing sentinel,
+S-03,0,2023-01-07,true zero keep as 0,Müller
+S-04,<LOD,2023-01-08,below detection limit,
+S-05,1.2e3,2023-01-09,scientific notation,Müller
+S-06,150,2023-01-10,out of physical range,
+S-07,ＮＡ,2023-01-11,fullwidth NA,
+S-08,ND,2023-01-12,not detected,
