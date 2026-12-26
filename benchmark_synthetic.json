@@ -1,0 +1,35 @@
+{
+  "baseline": {
+    "conflicts_detected": 0,
+    "lod_semantics_preserved": false,
+    "missing_types_correct": 0,
+    "mojibake_repaired": 0,
+    "outliers_flagged": 0,
+    "report_reconciled": false,
+    "rows": 9,
+    "true_zero_preserved": true,
+    "unit_conversions": 0
+  },
+  "note": "Synthetic demonstration only; NOT official benchmark scores.",
+  "skill": {
+    "conflicts_detected": 1,
+    "lod_semantics_preserved": true,
+    "missing_types_correct": 4,
+    "mojibake_repaired": 1,
+    "outliers_flagged": 2,
+    "output_contract_covered": true,
+    "report_reconciled": true,
+    "rows": 9,
+    "true_zero_preserved": true,
+    "unit_conversions": 5
+  },
+  "synthetic_truth": {
+    "conflict_field": "note",
+    "missing_types_expected": 4,
+    "mojibake_row": "1",
+    "outliers_expected": 2,
+    "rows_expected": 9,
+    "true_zero_row": "4",
+    "unit_convert_expected": 5
+  }
+}
